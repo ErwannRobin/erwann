@@ -245,7 +245,7 @@ export const projectRecords: ProjectRecord[] = [{
     url: "https://monet.erwann.app",
     screenshot: "monet-screenshot.jpg",
     tags: ["3D", "Art", "Exploration"],
-    categories: ["Fun", "Design"],
+    categories: ["Fun", "Design", "Games"],
     date: "Dec 2026"
   }, {
     title: "Portfolio",
