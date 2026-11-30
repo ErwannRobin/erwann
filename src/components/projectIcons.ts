@@ -22,6 +22,7 @@ import icon20 from "@/assets/project-icons/roadster-flight.png.asset.json";
 import logosIcon from "@/assets/project-icons/logos.png";
 import claimYourSpotIcon from "@/assets/project-icons/claim-your-spot.png";
 import skitchCraftIcon from "@/assets/project-icons/skitchcraft.png";
+import monetIcon from "@/assets/project-icons/monet.svg.asset.json";
 
 export const projectIcons: Record<string, string> = {
   "Back to the Future Logo Generator": icon0.url,
@@ -48,5 +49,6 @@ export const projectIcons: Record<string, string> = {
   "Famous Logo Generators": logosIcon,
   "Claim Your Spot": claimYourSpotIcon,
   "SkitchCraft": skitchCraftIcon,
+  "Monet": monetIcon.url,
   "Portfolio": `${import.meta.env.BASE_URL}icon-192.png`,
 };

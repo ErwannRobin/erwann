@@ -50,3 +50,7 @@
 # Promo video generators
 - [x] Add promo video generator links for Claim Your Spot, Voxal, and Awalé.
 - [x] Show each link in the opened project details and verify its destination.
+
+# Monet
+- [x] Add the first December project with a matching miniature and its site icon.
+- [x] Verify the timeline, grid, project details, and destination.
