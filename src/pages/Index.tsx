@@ -83,7 +83,7 @@ const Index = () => {
       <TiltLight />
       <Hero />
 
-      <section id="projects" tabIndex={-1} className="editorial-projects focus:outline-none container mx-auto px-4 py-16 relative z-10">
+      <section id="projects" tabIndex={-1} className="editorial-projects focus:outline-none container mx-auto px-4 pt-6 pb-16 relative z-10">
         {/* View toggle */}
         <div className="gallery-toolbar relative flex flex-wrap items-center justify-between gap-3 mb-5 animate-fade-in">
           <div className="flex items-center gap-3">

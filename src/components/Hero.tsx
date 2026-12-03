@@ -92,7 +92,7 @@ export const Hero = () => {
         <span className="hero-title text-lg md:text-2xl font-extrabold">Erwann's projects</span>
       </div>
 
-      <section className="mobile-editorial-hero relative flex justify-center pt-6 pb-10 md:pt-8 md:pb-16 min-h-[30vh] md:min-h-[36vh] z-10">
+      <section className="mobile-editorial-hero relative flex justify-center pt-6 pb-6 md:pt-8 md:pb-6 min-h-[24vh] md:min-h-[26vh] z-10">
         <div
           className="container mx-auto px-4 z-20 text-center animate-fade-in"
           style={{ opacity, transform: `scale(${scale})`, transformOrigin: "top center" }}
