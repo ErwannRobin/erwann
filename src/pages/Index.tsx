@@ -77,13 +77,13 @@ const Index = () => {
   // Dialog arrows follow what is on screen: the horizontal timeline reads oldest first.
   const displayed = view === "grid" ? filtered : horizontal ? [...timelineProjects].reverse() : timelineProjects;
 
-  return <div className="min-h-screen relative">
+  return <div className="min-h-screen relative flex flex-col">
       <a href="#projects" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:ring-2 focus:ring-ring">Skip to projects</a>
       <CursorGlow />
       <TiltLight />
       <Hero />
 
-      <section id="projects" tabIndex={-1} className="editorial-projects focus:outline-none container mx-auto px-4 pt-6 pb-16 lg:pb-4 relative z-10">
+      <section id="projects" tabIndex={-1} className="editorial-projects w-full flex-1 focus:outline-none container mx-auto px-4 pt-6 pb-16 lg:pb-4 relative z-10">
         {/* View toggle */}
         <div className="gallery-toolbar relative flex flex-wrap items-center justify-between gap-3 mb-5 animate-fade-in">
           <div className="flex items-center gap-3">
