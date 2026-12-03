@@ -230,16 +230,16 @@ All colors MUST be HSL.
 }
 @media (min-width: 1024px) and (min-aspect-ratio: 1001/1000) {
   
-  .history-scroll { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: hsl(var(--primary) / 0.6) hsl(var(--muted) / 0.4); padding: 0 16px 20px; scroll-padding-inline: 16px; }
+  .history-scroll { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: hsl(var(--primary) / 0.6) hsl(var(--muted) / 0.4); padding: 0 16px 4px; scroll-padding-inline: 16px; }
   .history-scroll:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 4px; border-radius: 8px; }
   .history-track { position: relative; display: flex; width: max-content; gap: 48px; padding-inline: 8px; }
-  .history-track::before { content: ""; position: absolute; top: 290px; left: 0; right: 0; height: 2px; background: var(--signature-gradient); box-shadow: 0 0 14px hsl(var(--signature-cyan) / 0.35); }
-  .history-entry { position: relative; flex: 0 0 320px; width: 320px; height: 580px; }
-  .history-entry .art-project { position: absolute; width: 100%; top: 20px; aspect-ratio: 4 / 3; }
-  .history-entry:nth-child(even) .art-project { top: 320px; }
-  .history-entry::before { content: ""; position: absolute; width: 1px; height: 30px; top: 260px; left: 50%; background: hsl(var(--signature-cyan) / 0.55); }
-  .history-entry:nth-child(even)::before { top: 290px; }
-  .history-marker { display: block; position: absolute; top: 290px; left: 50%; z-index: 3; }
+  .history-track::before { content: ""; position: absolute; top: 270px; left: 0; right: 0; height: 2px; background: var(--signature-gradient); box-shadow: 0 0 14px hsl(var(--signature-cyan) / 0.35); }
+  .history-entry { position: relative; flex: 0 0 320px; width: 320px; height: 540px; }
+  .history-entry .art-project { position: absolute; width: 100%; top: 10px; aspect-ratio: 4 / 3; }
+  .history-entry:nth-child(even) .art-project { top: 290px; }
+  .history-entry::before { content: ""; position: absolute; width: 1px; height: 20px; top: 250px; left: 50%; background: hsl(var(--signature-cyan) / 0.55); }
+  .history-entry:nth-child(even)::before { top: 270px; }
+  .history-marker { display: block; position: absolute; top: 270px; left: 50%; z-index: 3; }
   .history-dot { display: block; position: absolute; width: 10px; height: 10px; border-radius: 50%; transform: translate(-50%, -40%); background: hsl(var(--signature-cyan)); border: 2px solid hsl(var(--background)); box-shadow: 0 0 12px hsl(var(--signature-cyan) / 0.65); }
   .history-date { position: absolute; top: 14px; left: 0; transform: translateX(-50%); white-space: nowrap; font-size: 12px; font-weight: 600; color: hsl(var(--muted-foreground)); }
   .history-entry:nth-child(even) .history-date { top: auto; bottom: 14px; }
