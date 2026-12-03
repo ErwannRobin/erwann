@@ -1,4 +1,4 @@
-import { Github, Twitter, Linkedin, Mail } from "lucide-react";
+import { Github, Twitter, Linkedin, Mail, Coffee } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export const Footer = () => {
@@ -7,6 +7,7 @@ export const Footer = () => {
     { icon: Twitter, href: "https://twitter.com/diwann", label: "Twitter" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/erwannrobin/", label: "LinkedIn" },
     { icon: Mail, href: "mailto:contact@phone-verif.com", label: "Email" },
+    { icon: Coffee, href: "https://buymeacoffee.com/erwannr", label: "Buy me a coffee" },
   ];
 
   return (
