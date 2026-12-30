@@ -54,3 +54,8 @@
 # Monet
 - [x] Add the first December project with a matching miniature and its site icon.
 - [x] Verify the timeline, grid, project details, and destination.
+
+# Animated share preview
+- [x] Remove the Lovable mention from the page description.
+- [x] Create a short looping portfolio video and attach it to the share tags, retaining the still image.
+- [x] Verify the served tags and public video delivery (1200×630 H.264, 4 seconds, under 1 MB).
