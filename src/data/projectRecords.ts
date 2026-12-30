@@ -242,7 +242,7 @@ export const projectRecords: ProjectRecord[] = [{
     title: "Monet",
     description: "An impressionist 3D stroll through Claude Monet’s gardens at Giverny.",
     longDescription: "A contemplative journey through Claude Monet’s property at Giverny, from 1883 to 1926. Wander through the Clos Normand, cross the Japanese bridge, or drift across the water-lily pond in a rowboat. Change the date, time, season or weather and watch the garden, the painter and the painting itself evolve. Every scene is painted in real time without photographic textures — an impressionist canvas in motion. A work in progress, playable on iPhone or with a keyboard and mouse.",
-    url: "https://monet.erwann.app",
+    url: "https://gardenoflights.app",
     screenshot: "monet-screenshot.jpg",
     tags: ["3D", "Art", "Exploration"],
     categories: ["Fun", "Design", "Games"],
